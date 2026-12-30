@@ -1,7 +1,7 @@
 console.clear();
 
-const sound = new Howl({src: ['https://fastly.jsdelivr.net/gh/jh2038861379/my@main//assets/sound.mp3']});
-const bgm = new Howl({src: ['https://fastly.jsdelivr.net/gh/jh2038861379/my@main//assets/bgm.mp3'], html5:true, loop: true, volume: 0.2});
+const sound = new Howl({src: ['https://fastly.jsdelivr.net/gh/jackh888/muyu@main/assets/sound.mp3']});
+const bgm = new Howl({src: ['https://fastly.jsdelivr.net/gh/jackh888/muyu@main/assets/bgm.mp3'], html5:true, loop: true, volume: 0.2});
 
 
 var ringId = 0;
